@@ -1,0 +1,178 @@
+﻿categoria_id;indice_final;variacao_pct;nome;codigo;nivel;tipo;fonte_url
+7169;139,1527349178;39,1527349178;Índice geral;;0;geral;https://sidra.ibge.gov.br/tabela/7060
+7171;158,0946464492;58,0946464492;Alimentação no domicílio;11;2;alimentacao;https://sidra.ibge.gov.br/tabela/7060
+7172;140,6963538587;40,6963538587;Cereais, leguminosas e oleaginosas;1101;3;item;https://sidra.ibge.gov.br/tabela/7060
+7173;153,5127260382;53,5127260382;Arroz;1101002;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7175;141,8929225299;41,8929225299;Feijão - mulatinho;1101051;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7176;99,7459794422;-0,2540205578;Feijão - preto;1101052;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7184;148,0619331274;48,0619331274;Farinhas, féculas e massas;1102;3;item;https://sidra.ibge.gov.br/tabela/7060
+7185;144,5791672322;44,5791672322;Farinha de arroz;1102001;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7187;134,6517351906;34,6517351906;Macarrão;1102006;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7188;135,4660034072;35,4660034072;Fubá de milho;1102008;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7190;126,8573830396;26,8573830396;Flocos de milho;1102010;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7191;152,0316153763;52,0316153763;Farinha de trigo;1102012;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7195;166,8815221999;66,8815221999;Farinha de mandioca;1102023;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7200;162,7546885397;62,7546885397;Tubérculos, raízes e legumes;1103;3;item;https://sidra.ibge.gov.br/tabela/7060
+7201;237,1876996367;137,1876996367;Batata-doce;1103002;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7202;154,3310727379;54,3310727379;Batata-inglesa;1103003;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7203;157,0452170830;57,0452170830;Inhame;1103004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7204;220,8376481339;120,8376481339;Mandioca (aipim);1103005;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7206;193,2678091773;93,2678091773;Abobrinha;1103020;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7209;131,3766245852;31,3766245852;Pepino;1103025;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7210;256,3787492836;156,3787492836;Pimentão;1103026;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7212;152,3002033508;52,3002033508;Tomate;1103028;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7215;155,2693886361;55,2693886361;Cebola;1103043;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7216;168,8745714287;68,8745714287;Cenoura;1103044;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7219;181,2807037077;81,2807037077;Açúcares e derivados;1104;3;item;https://sidra.ibge.gov.br/tabela/7060
+7220;176,5300758586;76,5300758586;Açúcar refinado;1104003;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7221;167,8279183030;67,8279183030;Açúcar cristal;1104004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7230;174,9050591930;74,9050591930;Sorvete;1104032;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7233;113,0321751359;13,0321751359;Doce de frutas em pasta;1104060;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7241;184,5980264129;84,5980264129;Hortaliças e verduras;1105;3;item;https://sidra.ibge.gov.br/tabela/7060
+7242;201,8923878945;101,8923878945;Alface;1105001;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7244;164,7548719319;64,7548719319;Coentro;1105004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7245;156,9583766355;56,9583766355;Couve;1105005;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7246;151,1725849855;51,1725849855;Couve-flor;1105006;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7248;184,5734330131;84,5734330131;Repolho;1105010;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7249;175,6042604350;75,6042604350;Cheiro-verde;1105012;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7253;167,9691544809;67,9691544809;Brócolis;1105019;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7254;195,5161415111;95,5161415111;Frutas;1106;3;item;https://sidra.ibge.gov.br/tabela/7060
+7255;140,4528168927;40,4528168927;Banana-da-terra;1106001;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7256;165,3020771773;65,3020771773;Abacaxi;1106003;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7257;108,6935435626;8,6935435626;Abacate;1106004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7258;174,9408285090;74,9408285090;Banana - d'água;1106005;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7259;246,7667176446;146,7667176446;Banana - maçã;1106006;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7260;199,9110311793;99,9110311793;Banana - prata;1106008;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7262;209,9938564882;109,9938564882;Laranja - baía;1106011;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7263;258,6580516765;158,6580516765;Laranja - lima;1106012;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7265;107,1754964161;7,1754964161;Limão;1106015;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7266;189,8561133610;89,8561133610;Maçã;1106017;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7267;236,0015121751;136,0015121751;Mamão;1106018;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7268;197,8141003703;97,8141003703;Manga;1106019;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7269;176,6244443042;76,6244443042;Maracujá;1106020;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7270;177,7298683323;77,7298683323;Melancia;1106021;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7271;220,2070905466;120,2070905466;Melão;1106022;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7272;194,5683955715;94,5683955715;Pera;1106023;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7275;470,9707143147;370,9707143147;Tangerina;1106027;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7276;146,8319899072;46,8319899072;Uva;1106028;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7279;185,1220002800;85,1220002800;Laranja - pera;1106039;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7280;193,4473842248;93,4473842248;Morango;1106051;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7281;141,5062685411;41,5062685411;Goiaba;1106084;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7283;144,4884505134;44,4884505134;Carnes;1107;3;item;https://sidra.ibge.gov.br/tabela/7060
+7285;122,7189677291;22,7189677291;Fígado;1107009;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7287;141,9031781262;41,9031781262;Carne de porco;1107018;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7288;121,4585808927;21,4585808927;Carne de carneiro;1107031;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7290;157,5919458201;57,5919458201;Cupim;1107081;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7291;145,1918052238;45,1918052238;Contrafilé;1107084;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7292;114,6013066773;14,6013066773;Filé-mignon;1107085;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7293;143,0884396183;43,0884396183;Chã de dentro;1107087;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7294;133,9067338655;33,9067338655;Alcatra;1107088;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7295;148,8266125011;48,8266125011;Patinho;1107089;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7296;138,9972662247;38,9972662247;Lagarto redondo;1107090;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7298;155,6942725012;55,6942725012;Músculo;1107093;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7299;149,7884276277;49,7884276277;Pá;1107094;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7300;148,6611258947;48,6611258947;Acém;1107095;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7301;153,7250906961;53,7250906961;Peito;1107096;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7302;152,5222453656;52,5222453656;Costela;1107099;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7303;116,3078496437;16,3078496437;Pescados;1108;3;item;https://sidra.ibge.gov.br/tabela/7060
+7305;120,7225938701;20,7225938701;Peixe - anchova;1108002;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7306;121,6414470837;21,6414470837;Peixe - corvina;1108004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7309;150,7752153393;50,7752153393;Peixe - tainha;1108011;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7310;108,6481352343;8,6481352343;Peixe - sardinha;1108012;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7311;100,4062573948;0,4062573948;Camarão;1108013;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7313;125,0639452471;25,0639452471;Peixe - cavala;1108019;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7317;101,5899538247;1,5899538247;Peixe - serra;1108032;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7320;106,1835660162;6,1835660162;Peixe - pescada;1108038;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7323;124,1424653908;24,1424653908;Caranguejo;1108045;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7333;102,9967038516;2,9967038516;Peixe - dourada;1108088;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7335;135,6297094266;35,6297094266;Carnes e peixes industrializados;1109;3;item;https://sidra.ibge.gov.br/tabela/7060
+7336;134,7517532654;34,7517532654;Presunto;1109002;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7339;141,3648817024;41,3648817024;Linguiça;1109008;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7341;120,2047635726;20,2047635726;Mortadela;1109010;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7343;146,1686825156;46,1686825156;Bacalhau;1109023;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7347;112,6514327327;12,6514327327;Carne de porco salgada e defumada;1109058;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7349;158,0396957363;58,0396957363;Aves e ovos;1110;3;item;https://sidra.ibge.gov.br/tabela/7060
+7355;152,5625574221;52,5625574221;Ovo de galinha;1110044;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7356;155,6385239003;55,6385239003;Leites e derivados;1111;3;item;https://sidra.ibge.gov.br/tabela/7060
+7358;154,6203553798;54,6203553798;Leite condensado;1111008;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7359;167,9556576130;67,9556576130;Leite em pó;1111009;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7367;142,8001090374;42,8001090374;Manteiga;1111031;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7368;157,6177768208;57,6177768208;Leite fermentado;1111038;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7372;152,7257939579;52,7257939579;Panificados;1112;3;item;https://sidra.ibge.gov.br/tabela/7060
+7373;155,8878637937;55,8878637937;Biscoito;1112003;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7375;149,3487553641;49,3487553641;Pão francês;1112015;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7376;148,3880869815;48,3880869815;Pão doce;1112017;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7377;165,2222826586;65,2222826586;Pão de forma;1112018;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7378;153,7579360350;53,7579360350;Bolo;1112019;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7380;161,8830740344;61,8830740344;Pão de queijo;1112025;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7384;190,1865311157;90,1865311157;Óleos e gorduras;1113;3;item;https://sidra.ibge.gov.br/tabela/7060
+7385;212,5116157281;112,5116157281;Óleo de soja;1113013;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7386;173,3833050787;73,3833050787;Azeite de oliva;1113014;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7389;176,1701822337;76,1701822337;Bebidas e infusões;1114;3;item;https://sidra.ibge.gov.br/tabela/7060
+7390;147,3306976565;47,3306976565;Suco de frutas;1114001;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7392;316,3173619992;216,3173619992;Café moído;1114022;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7393;185,1666204800;85,1666204800;Café solúvel;1114023;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7396;141,3416001038;41,3416001038;Cerveja;1114084;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7397;151,0901590676;51,0901590676;Outras bebidas alcoólicas;1114085;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7399;123,6435892068;23,6435892068;Vinho;1114087;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7401;155,8373315527;55,8373315527;Enlatados e conservas;1115;3;item;https://sidra.ibge.gov.br/tabela/7060
+7406;145,6499153496;45,6499153496;Palmito em conserva;1115016;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7407;152,5732805536;52,5732805536;Pepino em conserva;1115017;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7411;141,7886101863;41,7886101863;Sopa desidratada;1115056;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7412;157,5216833524;57,5216833524;Azeitona;1115057;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7415;149,9856868982;49,9856868982;Sal e condimentos;1116;3;item;https://sidra.ibge.gov.br/tabela/7060
+7416;166,0177499625;66,0177499625;Leite de coco;1116001;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7418;129,9623836635;29,9623836635;Alho;1116010;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7420;147,2255337102;47,2255337102;Colorau;1116022;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7421;117,0538029248;17,0538029248;Caldo de tucupi;1116023;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7422;148,9845226543;48,9845226543;Fermento;1116026;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7423;173,9633138191;73,9633138191;Maionese;1116033;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7424;137,9815097229;37,9815097229;Vinagre;1116041;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7425;164,3894671596;64,3894671596;Caldo concentrado;1116048;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+7428;159,5983421660;59,5983421660;Tempero misto;1116071;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+8874;164,8725527627;64,8725527627;Peixe - peroá;1108096;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12222;103,0120682815;3,0120682815;Feijão - carioca (rajado);1101073;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12224;138,9481319395;38,9481319395;Balas;1104018;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12294;153,0496508020;53,0496508020;Lagarto comum;1107091;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12300;114,1146179307;14,1146179307;Peixe - castanha;1108049;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12301;110,9772918478;10,9772918478;Peixe - palombeta;1108052;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12302;121,8450106715;21,8450106715;Peixe - tilápia;1108080;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12304;136,1772091127;36,1772091127;Salsicha;1109007;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12305;129,1751042283;29,1751042283;Salame;1109012;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12379;128,4910615996;28,4910615996;Carne-seca e de sol;1109056;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12393;147,1717745239;47,1717745239;Leite longa vida;1111004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12394;167,3077108827;67,3077108827;Iogurte e bebidas lácteas;1111019;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12395;157,8695186865;57,8695186865;Margarina;1113040;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12396;162,0144726842;62,0144726842;Açaí (emulsão);1114004;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12397;131,4846743743;31,4846743743;Sal;1116013;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+12431;119,7317094783;19,7317094783;Peixe - salmão;1108075;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+31694;182,0172028631;82,0172028631;Peixe - pintado;1108112;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+41129;119,0570102741;19,0570102741;Peixe - tambaqui;1108087;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47617;192,0317187580;92,0317187580;Feijão - macáçar (fradinho);1101053;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47618;177,7312355066;77,7312355066;Milho (em grão);1101079;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47619;162,6751350619;62,6751350619;Macarrão instantâneo;1102061;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47620;171,9592532575;71,9592532575;Açúcar demerara;1104067;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47621;137,8218251971;37,8218251971;Picanha;1107208;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47623;185,2127366282;85,2127366282;Peixe - filhote;1108092;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47624;103,5936364819;3,5936364819;Peixe - aruanã;1108125;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47627;171,0868595081;71,0868595081;Requeijão;1111021;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47628;145,4195634442;45,4195634442;Polpa de fruta (congelada);1114003;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47630;127,8778504989;27,8778504989;Suco em pó;1114090;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+47631;128,8835912599;28,8835912599;Chá mate (erva mate);1114091;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+101448;118,8961764945;18,8961764945;Capa de filé;1107097;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+101466;166,7459613549;66,7459613549;Peixe - curimatã;1108072;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107608;147,6263446162;47,6263446162;Massa semipreparada;1102029;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107609;190,0549916984;90,0549916984;Chocolate em barra e bombom;1104023;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107611;197,7797160713;97,7797160713;Chocolate e achocolatado em pó;1104052;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107615;118,7575745324;18,7575745324;Peixe - cação;1108029;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107616;118,0480790294;18,0480790294;Peixe - merluza;1108031;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107617;154,0000731144;54,0000731144;Frango inteiro;1110009;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107618;162,6808896608;62,6808896608;Frango em pedaços;1110010;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107619;157,9375163161;57,9375163161;Queijo;1111011;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107621;150,5171620330;50,5171620330;Refrigerante e água mineral;1114083;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107624;164,3774858495;64,3774858495;Sardinha em conserva;1115039;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107625;155,1238911383;55,1238911383;Salsicha em conserva;1115050;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107628;152,0874683177;52,0874683177;Milho-verde em conserva;1115058;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107630;151,0309072304;51,0309072304;Atum em conserva;1115075;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+107702;177,9609198977;77,9609198977;Alimento infantil;1115013;4;subitem;https://sidra.ibge.gov.br/tabela/7060
+109463;157,7131639340;57,7131639340;Atomatado;1116005;4;subitem;https://sidra.ibge.gov.br/tabela/7060

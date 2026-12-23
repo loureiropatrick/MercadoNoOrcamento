@@ -1,0 +1,6 @@
+# Bibliotecas para reproduzir a análise, os gráficos e o painel.
+pandas>=2.2,<4
+numpy>=2,<3
+matplotlib>=3.9,<4
+plotly>=6,<8
+# Ambiente validado: pandas 3.0.1, numpy 2.3.5, matplotlib 3.11.2, plotly 7.1.0.
